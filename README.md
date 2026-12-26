@@ -10,9 +10,9 @@ Saint Petersburg, Florida.
 
 **Documentation & DocOps**
 - **[doc-skills-library](https://github.com/pinklightultra/doc-skills-library)**: Structured, tool-agnostic skills for auditing, scoring, and linting documentation corpora before publication. Works with Claude Code, Codex, Grok, OpenCode agents, and others.
-- **[doc-type-classifier](https://github.com/pinklightultra/doc-type-classifier)**: Zero-dependency Python classifier that sorts HTML documentation into 13 structural types in microseconds without LLM calls.
+- **[doc-type-classifier](https://github.com/pinklightultra/doc-type-classifier)**: Zero-dependency Python classifier that sorts HTML documentation into 13 structural types. Now includes tool-agnostic agent instructions.
 - **[smartclient-capture-kit](https://github.com/pinklightultra/smartclient-capture-kit)**: Playwright screenshot automation for enterprise healthcare UIs with fail-closed PHI/PII redaction.
-- **[kbkit](https://github.com/pinklightultra/kbkit)**: Standard-library Python helpers for knowledge-base tooling (ADF, HTML, MCP tool results, paged APIs).
+- **[kbkit](https://github.com/pinklightultra/kbkit)**: Standard-library Python helpers for knowledge-base tooling (ADF, HTML, MCP tool results, paged APIs). Now includes tool-agnostic agent instructions.
 
 **Creative & Audio Tooling**
 - **[camelot-mashup-engine](https://github.com/pinklightultra/camelot-mashup-engine)**: Camelot-key vocal/instrumental mashup engine with stem separation, per-stem healing or saturation, mixdown export (WAV/MP3/FLAC/AAC), GUI, CLI, and workflow system. Recently updated with full stem-bounce support.
